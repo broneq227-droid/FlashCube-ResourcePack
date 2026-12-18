@@ -10,7 +10,7 @@ Logo FLASHCUBE.PL jako znaki czcionki:
 ## Zmiana paczki
 1. Edytuj pliki w `pack/`.
 2. `./build.sh` – tworzy `FlashCubePack.zip` i wypisuje SHA-1.
-3. Commit + push, potem na serwerze w `server.properties` ustaw nowe `resource-pack-sha1`.
+3. Commit + push, potem na serwerze w `server.properties` ustaw nowy adres (z hashem commita) i nowe `resource-pack-sha1`.
 
 ## server.properties
 ```
@@ -18,3 +18,5 @@ resource-pack=https://raw.githubusercontent.com/broneq227-droid/FlashCube-Resour
 resource-pack-sha1=<SHA-1 z build.sh>
 require-resource-pack=true
 ```
+
+Adres z hashem commita, nie `main`: GitHub przez kilka minut po pushu podaje stary plik spod `main`, wtedy SHA-1 się nie zgadza i gracze nie mogą wejść.
