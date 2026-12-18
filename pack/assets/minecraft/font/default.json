@@ -3,17 +3,17 @@
     {
       "type": "bitmap",
       "file": "flashcube:font/logo.png",
-      "height": 56,
-      "ascent": 50,
+      "height": 45,
+      "ascent": 45,
       "chars": [
         "\ue000"
       ]
     },
     {
       "type": "bitmap",
-      "file": "flashcube:font/logo.png",
-      "height": 18,
-      "ascent": 14,
+      "file": "flashcube:font/logo_small.png",
+      "height": 16,
+      "ascent": 12,
       "chars": [
         "\ue001"
       ]
