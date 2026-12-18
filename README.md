@@ -1,0 +1,20 @@
+# FlashCube – paczka zasobów
+
+Logo FLASHCUBE.PL jako znaki czcionki:
+
+| Znak | Gdzie | Rozmiar |
+|------|-------|---------|
+| `\uE000` | nagłówek tablisty (`tab.yml`) | wysokość 56 |
+| `\uE001` | tytuł sidebara (`scoreboard.yml`) | wysokość 18 |
+
+## Zmiana paczki
+1. Edytuj pliki w `pack/`.
+2. `./build.sh` – tworzy `FlashCubePack.zip` i wypisuje SHA-1.
+3. Commit + push, potem na serwerze w `server.properties` ustaw nowe `resource-pack-sha1`.
+
+## server.properties
+```
+resource-pack=https://raw.githubusercontent.com/broneq227-droid/FlashCube-ResourcePack/main/FlashCubePack.zip
+resource-pack-sha1=<SHA-1 z build.sh>
+require-resource-pack=true
+```

@@ -1,0 +1,22 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "flashcube:font/logo.png",
+      "height": 56,
+      "ascent": 50,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "flashcube:font/logo.png",
+      "height": 18,
+      "ascent": 14,
+      "chars": [
+        "\ue001"
+      ]
+    }
+  ]
+}
