@@ -14,7 +14,7 @@ Logo FLASHCUBE.PL jako znaki czcionki:
 
 ## server.properties
 ```
-resource-pack=https://raw.githubusercontent.com/broneq227-droid/FlashCube-ResourcePack/main/FlashCubePack.zip
+resource-pack=https://raw.githubusercontent.com/broneq227-droid/FlashCube-ResourcePack/<hash commita>/FlashCubePack.zip
 resource-pack-sha1=<SHA-1 z build.sh>
 require-resource-pack=true
 ```
