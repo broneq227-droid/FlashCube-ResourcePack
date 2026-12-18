@@ -4,8 +4,8 @@ Logo FLASHCUBE.PL jako znaki czcionki:
 
 | Znak | Gdzie | Rozmiar |
 |------|-------|---------|
-| `\uE000` | nagłówek tablisty (`tab.yml`) | wysokość 45 (1:1 z grafiką) |
-| `\uE001` | tytuł sidebara (`scoreboard.yml`) | wysokość 16 (osobna grafika 1:1) |
+| `\uE000` | nagłówek tablisty (`tab.yml`) | wysokość 45 (grafika 2×, 90 px) |
+| `\uE001` | tytuł sidebara (`scoreboard.yml`) | wysokość 16 (grafika 2×, 32 px) |
 
 ## Zmiana paczki
 1. Edytuj pliki w `pack/`.
