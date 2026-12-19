@@ -1,0 +1,83 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_sword"
+    },
+    "entries": [
+      {
+        "threshold": 11009,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_10"
+        }
+      },
+      {
+        "threshold": 11010,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_11"
+        }
+      },
+      {
+        "threshold": 11011,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_12"
+        }
+      },
+      {
+        "threshold": 11012,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_13"
+        }
+      },
+      {
+        "threshold": 11013,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_14"
+        }
+      },
+      {
+        "threshold": 11014,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_15"
+        }
+      },
+      {
+        "threshold": 11015,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_16"
+        }
+      },
+      {
+        "threshold": 11016,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_17"
+        }
+      },
+      {
+        "threshold": 11017,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/sword_18"
+        }
+      },
+      {
+        "threshold": 11018,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_sword"
+        }
+      }
+    ]
+  }
+}

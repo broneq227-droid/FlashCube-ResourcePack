@@ -1,0 +1,62 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/netherite_sword"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 11009
+      },
+      "model": "flashcube:item/sword_10"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11010
+      },
+      "model": "flashcube:item/sword_11"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11011
+      },
+      "model": "flashcube:item/sword_12"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11012
+      },
+      "model": "flashcube:item/sword_13"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11013
+      },
+      "model": "flashcube:item/sword_14"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11014
+      },
+      "model": "flashcube:item/sword_15"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11015
+      },
+      "model": "flashcube:item/sword_16"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11016
+      },
+      "model": "flashcube:item/sword_17"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11017
+      },
+      "model": "flashcube:item/sword_18"
+    }
+  ]
+}
