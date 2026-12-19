@@ -1,6 +1,7 @@
 {
   "_opis": "Model -> przedmiot i CustomModelData z configow pluginu. \"model\":\"custom\" = gotowy model 3D (miecze z /ulepsz). Po zmianie: ./build.sh",
   "dice": {"item": "iron_ingot", "cmd": 1},
+  "dragon_shard": {"item": "prismarine_shard", "cmd": 2006},
   "lantern": {"item": "brick", "cmd": 1},
   "popsicle": {"item": "stick", "cmd": 2, "parent": "handheld"},
   "deathfield": {"item": "fermented_spider_eye", "cmd": 1001},
@@ -16,7 +17,6 @@
   "stone_resistance": {"item": "paper", "cmd": 2002},
   "stone_agility": {"item": "paper", "cmd": 2003},
   "stone_intelligence": {"item": "paper", "cmd": 2004},
-  "hook": {"item": "fishing_rod", "cmd": 4, "parent": "handheld_rod", "cast": "hook_cast"},
   "sword_10": {"item": "netherite_sword", "cmd": 11009, "model": "custom"},
   "sword_11": {"item": "netherite_sword", "cmd": 11010, "model": "custom"},
   "sword_12": {"item": "netherite_sword", "cmd": 11011, "model": "custom"},
