@@ -9,6 +9,20 @@
     },
     "entries": [
       {
+        "threshold": 1001,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/dragon_shard_legacy"
+        }
+      },
+      {
+        "threshold": 1002,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/prismarine_shard"
+        }
+      },
+      {
         "threshold": 2006,
         "model": {
           "type": "minecraft:model",

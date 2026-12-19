@@ -6,6 +6,12 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1001
+      },
+      "model": "flashcube:item/dragon_shard_legacy"
+    },
+    {
+      "predicate": {
         "custom_model_data": 2006
       },
       "model": "flashcube:item/dragon_shard"

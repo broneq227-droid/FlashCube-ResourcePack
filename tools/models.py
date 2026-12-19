@@ -4,7 +4,7 @@
 - <=1.21.3: assets/minecraft/models/item/<item>.json (overrides custom_model_data)
 - <=1.20.4: stare nazwy przedmiotow (LEGACY_NAMES), np. turtle_scute -> scute
 Wpis: "model": "custom" = gotowy model w flashcube/models/item/<nazwa>.json (np. miecze 3D),
-"cast": <tekstura> = wygląd zarzuconej wędki.
+"cast": <tekstura> = wygląd zarzuconej wędki, "texture": <nazwa> = inna tekstura (aliasy starych CMD).
 Kazdy CMD dziala tylko dokladnie (N -> model, N+1 -> zwykly przedmiot).
 """
 import json, pathlib, collections
@@ -36,7 +36,7 @@ by_item = collections.defaultdict(list)
 for name, e in entries.items():
     item = e["item"]
     mid = f"flashcube:item/{name}" if e.get("model") == "custom" \
-        else custom_model(name, name, e.get("parent", PARENT.get(item, "generated")))
+        else custom_model(name, e.get("texture", name), e.get("parent", PARENT.get(item, "generated")))
     cast = custom_model(f"{name}_cast", e["cast"], PARENT.get(item, "generated")) if "cast" in e else None
     by_item[item].append((e["cmd"], mid, cast))
 

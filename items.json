@@ -25,5 +25,13 @@
   "sword_15": {"item": "netherite_sword", "cmd": 11014, "model": "custom"},
   "sword_16": {"item": "netherite_sword", "cmd": 11015, "model": "custom"},
   "sword_17": {"item": "netherite_sword", "cmd": 11016, "model": "custom"},
-  "sword_18": {"item": "netherite_sword", "cmd": 11017, "model": "custom"}
+  "sword_18": {"item": "netherite_sword", "cmd": 11017, "model": "custom"},
+  "dragon_shard_legacy": {"item": "prismarine_shard", "cmd": 1001, "texture": "dragon_shard"},
+  "stone_resistance_legacy": {"item": "paper", "cmd": 1300, "texture": "stone_resistance"},
+  "stone_intelligence_legacy": {"item": "paper", "cmd": 1301, "texture": "stone_intelligence"},
+  "stone_agility_legacy": {"item": "paper", "cmd": 1302, "texture": "stone_agility"},
+  "stone_strength_legacy": {"item": "paper", "cmd": 1303, "texture": "stone_strength"},
+  "pirate_chest": {"item": "paper", "cmd": 2010, "model": "custom"},
+  "pirate_chest_base": {"item": "paper", "cmd": 2011, "model": "custom"},
+  "pirate_chest_lid": {"item": "paper", "cmd": 2012, "model": "custom"}
 }

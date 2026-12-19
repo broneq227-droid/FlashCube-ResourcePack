@@ -6,6 +6,30 @@
   "overrides": [
     {
       "predicate": {
+        "custom_model_data": 1300
+      },
+      "model": "flashcube:item/stone_resistance_legacy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1301
+      },
+      "model": "flashcube:item/stone_intelligence_legacy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1302
+      },
+      "model": "flashcube:item/stone_agility_legacy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1303
+      },
+      "model": "flashcube:item/stone_strength_legacy"
+    },
+    {
+      "predicate": {
         "custom_model_data": 1304
       },
       "model": "flashcube:item/flamebag"
@@ -33,6 +57,24 @@
         "custom_model_data": 2004
       },
       "model": "flashcube:item/stone_intelligence"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2010
+      },
+      "model": "flashcube:item/pirate_chest"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2011
+      },
+      "model": "flashcube:item/pirate_chest_base"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2012
+      },
+      "model": "flashcube:item/pirate_chest_lid"
     }
   ]
 }

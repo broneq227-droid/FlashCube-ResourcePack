@@ -9,6 +9,34 @@
     },
     "entries": [
       {
+        "threshold": 1300,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/stone_resistance_legacy"
+        }
+      },
+      {
+        "threshold": 1301,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/stone_intelligence_legacy"
+        }
+      },
+      {
+        "threshold": 1302,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/stone_agility_legacy"
+        }
+      },
+      {
+        "threshold": 1303,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/stone_strength_legacy"
+        }
+      },
+      {
         "threshold": 1304,
         "model": {
           "type": "minecraft:model",
@@ -52,6 +80,34 @@
       },
       {
         "threshold": 2005,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/paper"
+        }
+      },
+      {
+        "threshold": 2010,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/pirate_chest"
+        }
+      },
+      {
+        "threshold": 2011,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/pirate_chest_base"
+        }
+      },
+      {
+        "threshold": 2012,
+        "model": {
+          "type": "minecraft:model",
+          "model": "flashcube:item/pirate_chest_lid"
+        }
+      },
+      {
+        "threshold": 2013,
         "model": {
           "type": "minecraft:model",
           "model": "minecraft:item/paper"
