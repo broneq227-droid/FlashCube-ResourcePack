@@ -12,8 +12,8 @@
     {
       "type": "bitmap",
       "file": "flashcube:font/logo_small.png",
-      "height": 16,
-      "ascent": 12,
+      "height": 19,
+      "ascent": 14,
       "chars": [
         "\ue001"
       ]
