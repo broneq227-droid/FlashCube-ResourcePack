@@ -5,7 +5,15 @@ Logo FLASHCUBE.PL jako znaki czcionki:
 | Znak | Gdzie | Rozmiar |
 |------|-------|---------|
 | `\uE000` | nagłówek tablisty (`tab.yml`) | wysokość 45 (grafika 2×, 90 px) |
-| `\uE001` | tytuł sidebara (`scoreboard.yml`) | wysokość 16 (grafika 2×, 32 px) |
+| `\uE001` | tytuł sidebara (`scoreboard.yml`) | wysokość 24 (grafika 2×, 48 px) |
+
+## Przedmioty (eventówki, kamienie)
+Tabela `items.json`: nazwa tekstury -> przedmiot i CustomModelData z configów pluginu.
+`./build.sh` generuje z niej modele dla wszystkich wersji gry (1.21.4+ `items/`, starsze `overrides`, ≤1.20.4 stare nazwy przedmiotów).
+Tekstury: `pack/assets/flashcube/textures/item/<nazwa>.png`. Nieprzypisane tekstury czekają w `do-przypisania/`.
+
+## Dźwięki
+`flashcube:bigwin` – dźwięk BIG WIN ze skrzynek (`pack/assets/flashcube/sounds/bigwin.ogg`).
 
 ## Zmiana paczki
 1. Edytuj pliki w `pack/`.

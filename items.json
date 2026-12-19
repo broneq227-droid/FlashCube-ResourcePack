@@ -1,0 +1,19 @@
+{
+  "_opis": "Model -> przedmiot i CustomModelData z configow pluginu. Po zmianie: ./build.sh",
+  "dice":                {"item": "iron_ingot",           "cmd": 1},
+  "lantern":             {"item": "brick",                "cmd": 1},
+  "popsicle":            {"item": "stick",                "cmd": 2,    "parent": "handheld"},
+  "deathfield":          {"item": "fermented_spider_eye", "cmd": 1001},
+  "beachball":           {"item": "snowball",             "cmd": 2},
+  "flamebag":            {"item": "paper",                "cmd": 1304},
+  "web_remover":         {"item": "blaze_rod",            "cmd": 1,    "parent": "handheld"},
+  "sandcastle":          {"item": "honeycomb",            "cmd": 1},
+  "bomb":                {"item": "fire_charge",          "cmd": 1001},
+  "schoolbell":          {"item": "gold_ingot",           "cmd": 3},
+  "trapgrenade":         {"item": "turtle_scute",         "cmd": 1001},
+  "coconut":             {"item": "enchanted_golden_apple", "cmd": 1},
+  "stone_strength":      {"item": "paper",                "cmd": 2001},
+  "stone_resistance":    {"item": "paper",                "cmd": 2002},
+  "stone_agility":       {"item": "paper",                "cmd": 2003},
+  "stone_intelligence":  {"item": "paper",                "cmd": 2004}
+}

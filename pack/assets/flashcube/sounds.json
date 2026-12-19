@@ -1,0 +1,6 @@
+{
+  "bigwin": {
+    "subtitle": "subtitles.flashcube.bigwin",
+    "sounds": [{"name": "flashcube:bigwin", "stream": false}]
+  }
+}

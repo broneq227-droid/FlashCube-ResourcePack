@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/paper"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1304
+      },
+      "model": "flashcube:item/flamebag"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2001
+      },
+      "model": "flashcube:item/stone_strength"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2002
+      },
+      "model": "flashcube:item/stone_resistance"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2003
+      },
+      "model": "flashcube:item/stone_agility"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2004
+      },
+      "model": "flashcube:item/stone_intelligence"
+    }
+  ]
+}
