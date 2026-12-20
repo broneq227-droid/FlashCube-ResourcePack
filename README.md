@@ -2,10 +2,13 @@
 
 Logo FLASHCUBE.PL jako znaki czcionki:
 
-| Znak | Gdzie | Rozmiar |
+| Znaki | Gdzie | Rozmiar |
 |------|-------|---------|
-| `\uE000` | nagłówek tablisty (`tab.yml`) | wysokość 45 (grafika 2×, 90 px) |
-| `\uE001` | tytuł sidebara (`scoreboard.yml`) | wysokość 24 (grafika 2×, 48 px; ascent 18) |
+| `\uE000\uE00F\uE002\uE00F\uE003` | nagłówek tablisty (`tab.yml`) | wysokość 45 (grafika 2×, 3 kawałki po 174 px) |
+| `\uE001\uE00F\uE004` | tytuł sidebara (`scoreboard.yml`) | wysokość 24 (grafika 2×, 2 kawałki po 138 px; ascent 18) |
+
+`\uE00F` = spacja -1 (skleja kawałki). Jeden znak nie może mieć więcej niż 256 px szerokości – szersze glify
+nie mieszczą się na teksturze czcionki i gra pokazuje kwadrat zamiast logo.
 
 ## Przedmioty (eventówki, kamienie)
 Tabela `items.json`: nazwa tekstury -> przedmiot i CustomModelData z configów pluginu.

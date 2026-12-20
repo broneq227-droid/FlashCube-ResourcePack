@@ -2,21 +2,27 @@
   "providers": [
     {
       "type": "bitmap",
-      "file": "flashcube:font/logo.png",
+      "file": "flashcube:font/logo_tab.png",
       "height": 45,
       "ascent": 45,
       "chars": [
-        "\ue000"
+        "\ue000\ue002\ue003"
       ]
     },
     {
       "type": "bitmap",
-      "file": "flashcube:font/logo_small.png",
+      "file": "flashcube:font/logo_sidebar.png",
       "height": 24,
       "ascent": 18,
       "chars": [
-        "\ue001"
+        "\ue001\ue004"
       ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\ue00f": -1
+      }
     }
   ]
 }
