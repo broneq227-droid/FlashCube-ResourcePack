@@ -1,6 +1,6 @@
 """Tekstury kluczy skrzynek (tripwire_hook + CMD 3001-3005) i luckyblocka (podmienia teksture gabki).
 
-Klucze 32x32: grot (obrecz) z kamieniem w kolorze skrzynki, trzon i zabki.
+Klucze 16x16 (pixel art jak w vanilli): obrecz z kamieniem, trzon i zabki, kontur.
 Uruchom: python3 tools/keys.py (potem ./build.sh).
 """
 import math, pathlib
@@ -22,77 +22,47 @@ def mix(a, b, t):
 def shade(c, k):
     return tuple(max(0, min(255, int(v * k))) for v in c)
 
-def key(name, metal, gem, gem2, symbol):
-    img = Image.new("RGBA", (N, N), (0, 0, 0, 0))
-    px = img.load()
-    dark = shade(metal, 0.45)
-    hi = mix(metal, (255, 255, 255), 0.55)
-    # Klucz po skosie: obrecz w lewym gornym rogu, trzon do prawego dolnego.
-    cx, cy, r_out, r_in = 10.5, 10.5, 8.6, 4.6
-    def put(x, y, c):
-        if 0 <= x < N and 0 <= y < N:
-            px[x, y] = c + (255,)
-    # trzon (skos) z zabkami
-    for t in range(0, 17):
-        x, y = 15 + t, 15 + t
-        for w in (-1, 0, 1):
-            put(x + w, y - w, metal if w == 0 else (hi if w < 0 else dark))
-        put(x + 2, y - 2, dark) if t % 2 == 0 else None
-    for (tx, ty) in ((24, 26), (25, 27), (27, 23), (28, 24), (22, 28), (21, 29)):
-        put(tx, ty, metal)
-        put(tx + 1, ty + 1, dark)
-    # obrecz
-    for y in range(N):
-        for x in range(N):
-            d = math.hypot(x + 0.5 - cx, y + 0.5 - cy)
-            if r_in <= d <= r_out:
-                ang = math.atan2(y + 0.5 - cy, x + 0.5 - cx)
-                light = 0.75 + 0.45 * math.cos(ang + 2.3)  # swiatlo z lewej gory
-                c = shade(metal, light)
-                if d > r_out - 1.0 or d < r_in + 0.8:
-                    c = shade(c, 0.6)
-                put(x, y, c)
-            elif d < r_in:
-                # kamien w srodku obreczy: gradient + odblask
-                t = min(1.0, d / r_in)
-                c = mix(gem2, gem, t)
-                put(x, y, c)
-    # symbol na kamieniu (5x5, wycentrowany)
-    for j, row in enumerate(symbol):
-        for i, ch in enumerate(row):
-            if ch == "#":
-                put(int(cx) - 2 + i, int(cy) - 2 + j, (255, 255, 255))
-            elif ch == "+":
-                put(int(cx) - 2 + i, int(cy) - 2 + j, mix(gem, (255, 255, 255), 0.5))
-    # odblask
-    put(int(cx) - 3, int(cy) - 3, mix(gem2, (255, 255, 255), 0.8))
-    # obrys calego klucza (ciemny kontur)
-    out = img.copy()
-    op = out.load()
-    for y in range(N):
-        for x in range(N):
-            if px[x, y][3] == 0:
-                for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                    nx, ny = x + dx, y + dy
-                    if 0 <= nx < N and 0 <= ny < N and px[nx, ny][3]:
-                        op[x, y] = shade(metal, 0.25) + (255,)
-                        break
-    out.save(ITEM / f"key_{name}.png")
-    return out
-
-STAR = [".+#+.", "+###+", "#####", "+###+", ".+#+."]
-BOLT = ["..##.", ".##..", "####.", "..##.", ".##.."]
-DIAM = ["..#..", ".###.", "#####", ".###.", "..#.."]
-MASK = [".....", "##.##", "#####", ".#.#.", "....."]
-MOON = [".##..", "##...", "##...", "##...", ".##.."]
-
-keys = {
-    "epicbox": key("epicbox", rgb("B9B6C8"), rgb("9B30FF"), rgb("E3B5FF"), DIAM),
-    "starbox": key("starbox", rgb("E8B830"), rgb("FFB000"), rgb("FFF3A0"), STAR),
-    "flashbox": key("flashbox", rgb("3FE0FF"), rgb("FFE600"), rgb("FFFFFF"), BOLT),
-    "kostiumy": key("kostiumy", rgb("F0A8C8"), rgb("FF3F8E"), rgb("FFD1E6"), MASK),
-    "afk": key("afk", rgb("8FA8B8"), rgb("1FB86B"), rgb("B8FFD8"), MOON),
-}
+BOW = [
+"................",
+"...OOOOO........",
+"..OHLLLMO.......",
+".OHLOOOMDO......",
+".OLOgWgOMO......",
+".OLOgGGODO......",
+".OMOGGGODO......",
+".OMDOOODMO......",
+"..OODDDMO.......",
+]
+def template():
+    g=[[c for c in r] for r in BOW]+[['.']*16 for _ in range(16-len(BOW))]
+    def put(x,y,c):
+        if 0<=x<16 and 0<=y<16: g[y][x]=c
+    for y in range(8,14):
+        put(y-1,y,'D'); put(y,y,'M'); put(y+1,y,'L')
+    put(13,14,'D'); put(14,14,'M')
+    # zabki (w dol w lewo)
+    for (x,y,c) in ((8,11,'M'),(7,12,'D'),(7,11,'L'),(10,13,'M'),(9,14,'D'),(9,13,'L')):
+        put(x,y,c)
+    # kontur
+    src=[r[:] for r in g]
+    for y in range(16):
+        for x in range(16):
+            if g[y][x]=='.' and any(0<=x+dx<16 and 0<=y+dy<16 and src[y+dy][x+dx] not in '.O' for dx,dy in ((1,0),(-1,0),(0,1),(0,-1))):
+                g[y][x]='o'
+    return [''.join(r).replace('o','O') for r in g]
+T = template()
+def key(name, metal, gem):
+    N = 16
+    m=rgb(metal); g=rgb(gem)
+    pal={'O':shade(m,0.28),'D':shade(m,0.62),'M':m,'L':mix(m,(255,255,255),0.35),'H':mix(m,(255,255,255),0.7),
+         'G':g,'g':mix(g,(255,255,255),0.35),'W':(255,255,255)}
+    img=Image.new("RGBA",(N,N),(0,0,0,0)); px=img.load()
+    for y,row in enumerate(T):
+        for x,ch in enumerate(row):
+            if ch in pal: px[x,y]=pal[ch]+(255,)
+    img.save(ITEM/f"key_{name}.png"); return img
+KEYS=[key("epicbox","A64BFF","FF5CF0"), key("starbox","FFB300","FFFFFF"), key("flashbox","1FC8FF","FFE600"),
+    key("kostiumy","FF4F9A","FFFFFF"), key("afk","26C46E","D8FF4A")]
 
 # Luckyblock: zolty blok z "?" i ramka (podmienia gabke - item i postawiony blok).
 QM = [
@@ -137,7 +107,8 @@ img.save(BLOCK / "sponge.png")
 
 # podglad
 sheet = Image.new("RGBA", (N * 6 * 4, N * 4), (60, 60, 70, 255))
-for i, im in enumerate(list(keys.values()) + [img]):
-    sheet.paste(im.resize((N * 4, N * 4), Image.NEAREST), (i * N * 4, 0), im.resize((N * 4, N * 4), Image.NEAREST))
+for i, im in enumerate(KEYS + [img]):
+    big = im.resize((N * 4, N * 4), Image.NEAREST)
+    sheet.paste(big, (i * N * 4, 0), big)
 sheet.save("/tmp/claude-0/s/456607821055/scratchpad/preview/keys.png")
 print("klucze + luckyblock: ok")
