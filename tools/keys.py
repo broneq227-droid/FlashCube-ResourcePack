@@ -61,7 +61,7 @@ def key(name, metal, gem):
         for x,ch in enumerate(row):
             if ch in pal: px[x,y]=pal[ch]+(255,)
     img.save(ITEM/f"key_{name}.png"); return img
-KEYS=[key("epicbox","A64BFF","FF5CF0"), key("starbox","FFB300","FFFFFF"), key("flashbox","1FC8FF","FFE600"),
+KEYS=[key("epicbox","FFB300","FFFFFF"), key("starbox","A64BFF","FF5CF0"), key("flashbox","1FC8FF","FFE600"),
     key("kostiumy","FF4F9A","FFFFFF"), key("afk","26C46E","D8FF4A")]
 
 # Luckyblock: zolty blok z "?" i ramka (podmienia gabke - item i postawiony blok).
