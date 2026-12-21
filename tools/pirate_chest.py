@@ -13,10 +13,13 @@ TEX.mkdir(parents=True, exist_ok=True)
 rnd = random.Random(2010)
 
 def save(name, pixels):
-    img = Image.new("RGBA", (16, 16))
-    for y in range(16):
-        for x in range(16):
-            img.putpixel((x, y), pixels(x, y))
+    """Tekstura 32x32: wzor z 16x16 + drobne cieniowanie (ladniej przy powiekszonej skrzyni)."""
+    img = Image.new("RGBA", (32, 32))
+    for y in range(32):
+        for x in range(32):
+            c = pixels(x // 2, y // 2)
+            k = 1.0 + 0.06 * ((x + y) % 2 == 0) - 0.08 * (y % 2 == 1 and x % 2 == 1) + rnd.uniform(-0.04, 0.04)
+            img.putpixel((x, y), tuple(max(0, min(255, int(v * k))) for v in c[:3]) + (255,))
     img.save(TEX / f"{name}.png")
 
 def shade(c, k):

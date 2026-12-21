@@ -33,5 +33,10 @@
   "stone_strength_legacy": {"item": "paper", "cmd": 1303, "texture": "stone_strength"},
   "pirate_chest": {"item": "paper", "cmd": 2010, "model": "custom"},
   "pirate_chest_base": {"item": "paper", "cmd": 2011, "model": "custom"},
-  "pirate_chest_lid": {"item": "paper", "cmd": 2012, "model": "custom"}
+  "pirate_chest_lid": {"item": "paper", "cmd": 2012, "model": "custom"},
+  "key_epicbox": {"item": "tripwire_hook", "cmd": 3001},
+  "key_starbox": {"item": "tripwire_hook", "cmd": 3002},
+  "key_flashbox": {"item": "tripwire_hook", "cmd": 3003},
+  "key_kostiumy": {"item": "tripwire_hook", "cmd": 3004},
+  "key_afk": {"item": "tripwire_hook", "cmd": 3005}
 }

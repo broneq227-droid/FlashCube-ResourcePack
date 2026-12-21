@@ -23,6 +23,96 @@
       "advances": {
         "\ue00f": -1
       }
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/pink_tulip.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue020"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/iron_sword.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue021"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/iron_pickaxe.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue022"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/bow.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue023"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:block/wither_rose.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue024"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/nether_star.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue025"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/totem_of_undying.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue026"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/netherite_sword.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue027"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/ender_eye.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue028"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "minecraft:item/rabbit_foot.png",
+      "height": 8,
+      "ascent": 7,
+      "chars": [
+        "\ue029"
+      ]
     }
   ]
 }
