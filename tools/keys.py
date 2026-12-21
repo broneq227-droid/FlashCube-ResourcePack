@@ -1,6 +1,6 @@
 """Tekstury kluczy skrzynek (tripwire_hook + CMD 3001-3005) i luckyblocka (podmienia teksture gabki).
 
-Klucze 16x16 (pixel art jak w vanilli): obrecz z kamieniem, trzon i zabki, kontur.
+Klucze 16x16 (pixel art jak w vanilli): pusta obrecz, trzon i zabki, kontur.
 Uruchom: python3 tools/keys.py (potem ./build.sh).
 """
 import math, pathlib
@@ -27,9 +27,9 @@ BOW = [
 "...OOOOO........",
 "..OHLLLMO.......",
 ".OHLOOOMDO......",
-".OLOgWgOMO......",
-".OLOgGGODO......",
-".OMOGGGODO......",
+".OLO...OMO......",
+".OLO...ODO......",
+".OMO...ODO......",
 ".OMDOOODMO......",
 "..OODDDMO.......",
 ]
