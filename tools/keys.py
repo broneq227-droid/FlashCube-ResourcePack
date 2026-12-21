@@ -64,6 +64,46 @@ def key(name, metal, gem):
 KEYS=[key("epicbox","FFB300","FFFFFF"), key("starbox","A64BFF","FF5CF0"), key("flashbox","1FC8FF","FFE600"),
     key("kostiumy","FF4F9A","FFFFFF"), key("afk","26C46E","D8FF4A")]
 
+# Klucz FlashBox jako maly luckyblock (model 3D cube_all) z piorunem w srodku.
+BOLT = [
+"........##",
+".......##.",
+"......##..",
+".....##...",
+"....######",
+"......##..",
+".....##...",
+"....##....",
+"...##.....",
+"...#......",
+]
+def flash_lucky():
+    n = 16
+    im = Image.new("RGBA", (n, n)); p = im.load()
+    for y in range(n):
+        for x in range(n):
+            edge = min(x, y, n - 1 - x, n - 1 - y)
+            base = mix(rgb("FFE259"), rgb("FFA200"), (x + y) / (2 * n))
+            if edge == 0:
+                c = rgb("7A4A00")
+            elif edge == 1:
+                c = mix(base, (255, 255, 255), 0.45) if (x == 1 or y == 1) and x < n - 2 and y < n - 2 else shade(base, 0.72)
+            else:
+                c = shade(base, 0.97 + 0.06 * (((x * 7 + y * 13) % 5) / 5.0))
+            p[x, y] = c + (255,)
+    ox, oy = 2, 2
+    for j, row in enumerate(BOLT):
+        for i, ch in enumerate(row):
+            if ch == "#":
+                p[ox + i, oy + j] = (255, 255, 255, 255)
+    for j, row in enumerate(BOLT):
+        for i, ch in enumerate(row):
+            if ch == "#" and p[ox + i, oy + j + 1][:3] != (255, 255, 255):
+                p[ox + i, oy + j + 1] = rgb("B86A00") + (255,)
+    im.save(ITEM / "key_flashbox.png")
+    return im
+KEYS[2] = flash_lucky()
+
 # Luckyblock: zolty blok z "?" i ramka (podmienia gabke - item i postawiony blok).
 QM = [
     "..######..",
