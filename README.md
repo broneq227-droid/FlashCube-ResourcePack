@@ -10,11 +10,6 @@ Logo FLASHCUBE.PL jako znaki czcionki:
 `\uE00F` = spacja -1 (skleja kawałki). Jeden znak nie może mieć więcej niż 256 px szerokości – szersze glify
 nie mieszczą się na teksturze czcionki i gra pokazuje kwadrat zamiast logo.
 
-## Ikony patronów
-`\uE020`–`\uE029` = zwykłe tekstury przedmiotów z Minecrafta (wysokość 8) w kolejności: Afrodyta (tulipan), Ares (żelazny miecz),
-Hefajstos (kilof), Artemida (łuk), Hades (róża withera), Zeus (gwiazda Netheru), Tanatos (totem), Kratos (netherytowy miecz),
-Cyklop (oko Endu), Tyche (królicza łapka). Glif bez koloru (`&f`), inaczej gra przyciemnia teksturę.
-
 ## Klucze skrzynek i luckyblock
 `tripwire_hook` CMD 3001 epicbox, 3002 starbox, 3003 flashbox, 3004 kostiumy, 3005 afk (`tools/keys.py`).
 Luckyblock = gąbka z własną teksturą (`minecraft:block/sponge`).
