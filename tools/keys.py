@@ -101,6 +101,7 @@ def flash_lucky():
             if ch == "#" and p[ox + i, oy + j + 1][:3] != (255, 255, 255):
                 p[ox + i, oy + j + 1] = rgb("B86A00") + (255,)
     im.save(ITEM / "key_flashbox.png")
+    im.save(BLOCK / "wet_sponge.png")  # postawiony FlashBox = mokra gabka
     return im
 KEYS[2] = flash_lucky()
 
