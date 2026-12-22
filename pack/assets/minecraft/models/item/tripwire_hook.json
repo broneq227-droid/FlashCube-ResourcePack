@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:block/tripwire_hook"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 3001
+      },
+      "model": "flashcube:item/key_epicbox"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3002
+      },
+      "model": "flashcube:item/key_starbox"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3003
+      },
+      "model": "flashcube:item/key_flashbox"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3004
+      },
+      "model": "flashcube:item/key_kostiumy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3005
+      },
+      "model": "flashcube:item/key_afk"
+    }
+  ]
+}

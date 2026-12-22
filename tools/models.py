@@ -12,7 +12,7 @@ import json, pathlib, collections
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PACK = ROOT / "pack" / "assets"
 PARENT = {"stick": "handheld", "blaze_rod": "handheld", "fishing_rod": "handheld_rod", "netherite_sword": "handheld"}
-TEXTURE = {"enchanted_golden_apple": "golden_apple"}
+TEXTURE = {"enchanted_golden_apple": "golden_apple", "tripwire_hook": "minecraft:block/tripwire_hook"}
 LEGACY_NAMES = {"turtle_scute": "scute"}
 CAST = "minecraft:fishing_rod/cast"
 
@@ -62,5 +62,5 @@ for item, models in by_item.items():
     for legacy in {item, LEGACY_NAMES.get(item, item)}:
         write(PACK / "minecraft/models/item" / f"{legacy}.json",
               {"parent": f"minecraft:item/{PARENT.get(item, 'generated')}",
-               "textures": {"layer0": f"minecraft:item/{TEXTURE.get(item, legacy)}"}, "overrides": overrides})
+               "textures": {"layer0": tex if ":" in (tex := TEXTURE.get(item, legacy)) else f"minecraft:item/{tex}"}, "overrides": overrides})
 print(f"{len(entries)} modeli, {len(by_item)} przedmiotow")
